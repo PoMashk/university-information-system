@@ -1,0 +1,72 @@
+AdministrativeEmployee
+  AdministrativeEmployee : null
+ConsoleApp
+  ConsoleApp : null
+  main : void
+  run : void
+  read : String
+  number : int
+  choose : T
+  institutes : java.util.List
+  registerEmployee : void
+  createFaculty : void
+  createInstitute : void
+  appointDean : void
+  attachResearcher : void
+  createProject : void
+  assignToProject : void
+  createCourse : void
+  assignCourse : void
+  showSummary : void
+  loadDemo : void
+Course
+  Course : null
+  toString : String
+Employee
+  Employee : null
+  getUniversity : University
+  registerWith : void
+  toString : String
+Faculty
+  Faculty : null
+  appointDean : void
+  addInstitute : void
+  getInstitutes : java.util.List
+Institute
+  Institute : null
+  attachToFaculty : void
+  toString : String
+Lecturer
+  Lecturer : null
+  assignCourse : void
+  getCourses : java.util.List
+Project
+  Project : null
+  addParticipant : ProjectParticipation
+  getParticipations : java.util.List
+ProjectParticipation
+  ProjectParticipation : null
+ResearchEmployee
+  ResearchEmployee : null
+  attachToInstitute : void
+  getInstitutes : java.util.List
+University
+  University : null
+  requireText : String
+  registerEmployee : void
+  createFaculty : Faculty
+  createInstitute : Institute
+  appointDean : void
+  attachResearcher : void
+  createProject : Project
+  createCourse : Course
+  assignToProject : ProjectParticipation
+  assignCourse : void
+  requireEmployee : void
+  requireInstitute : void
+  getNumberOfEmployees : int
+  getFaculties : java.util.List
+  getEmployees : java.util.List
+  getProjects : java.util.List
+  getCourses : java.util.List
+  buildSummary : String

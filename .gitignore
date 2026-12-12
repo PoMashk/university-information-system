@@ -1,0 +1,6 @@
+build/
+.idea/
+*.iml
+*.vpp.bak*
+*.vpp.lck
+.DS_Store

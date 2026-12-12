@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="university.lab.builder" name="University lab model builder" description="Builds the university laboratory model" provider="PoMashk" class="ModelBuilder">
+  <runtime><library path="classes" relativePath="true"/></runtime>
+</plugin>
